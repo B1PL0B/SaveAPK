@@ -1,0 +1,33 @@
+# Build outputs & caches
+*.iml
+.gradle/
+.kotlin/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Android Studio / IDE / OS
+/.idea/
+.DS_Store
+Thumbs.db
+
+# Release signing keys & secrets (NEVER commit)
+*.jks
+*.keystore
+keystore.properties
+release-signing-keys.txt
+.env
+.env.*
+
+# Agent & internal tracking files
+AGENTS.md
+GOAL.md
+PROGRESS.md
+
+# Leftover / temporary / AI Studio artifacts
+.aistudio/
+public/
+metadata.json

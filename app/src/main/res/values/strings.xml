@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">SaveAPK</string>
+
+    <!-- Tabs & Top Bar -->
+    <string name="tab_installed">Installed</string>
+    <string name="tab_archived">Archived</string>
+    <string name="tab_with_count">%1$s · %2$d</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_close_search">Close search</string>
+    <string name="search_placeholder_installed">Search installed apps…</string>
+    <string name="search_placeholder_archived">Search archived backups…</string>
+    <string name="cd_sort">Sort</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_app_icon">%1$s icon</string>
+    <string name="cd_corrupt_apk">Corrupt APK file</string>
+
+    <!-- Sort options -->
+    <string name="sort_name_asc">Name (A–Z)</string>
+    <string name="sort_name_desc">Name (Z–A)</string>
+    <string name="sort_size_desc">Size (largest first)</string>
+    <string name="sort_updated_desc">Updated (newest first)</string>
+
+    <!-- Selection & Actions -->
+    <string name="selected_count">%1$d selected</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_clear_selection">Clear</string>
+    <string name="action_backup">Backup</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Status Badges -->
+    <string name="badge_backed_up">Already backed up</string>
+    <string name="badge_installed">Installed</string>
+    <string name="badge_system">System</string>
+    <string name="badge_split_apks">Split APKs</string>
+    <string name="archived_corrupt_apk">Corrupt APK</string>
+
+    <!-- First Run / Empty States -->
+    <string name="first_run_title">Choose where to save your backups</string>
+    <string name="first_run_body">Pick a folder on your device. SaveAPK only accesses the folder you choose — no broad storage permissions needed.</string>
+    <string name="first_run_cta">Choose folder</string>
+    <string name="empty_installed_title">No apps found</string>
+    <string name="empty_installed_body">Try clearing your search or enabling system apps in Settings.</string>
+    <string name="empty_archived_title">No backups yet</string>
+    <string name="empty_archived_body">Select apps on the Installed tab and tap Backup to save their APKs here.</string>
+    <string name="empty_archived_search_body">No backed up APKs match your search.</string>
+
+    <!-- Backup Progress & Result -->
+    <string name="backup_progress_title">Backing up %1$d of %2$d — %3$s</string>
+    <string name="backup_keep_open_hint">Keep SaveAPK open until backup finishes.</string>
+    <string name="backup_cancelling">Cancelling…</string>
+    <string name="backup_result_title">Backup complete</string>
+    <string name="backup_result_summary">%1$d saved · %2$d skipped · %3$d failed</string>
+    <string name="backup_status_saved">Saved</string>
+    <string name="backup_status_skipped">Already backed up</string>
+    <string name="backup_status_cancelled">Cancelled</string>
+    <string name="backup_status_failed">Failed</string>
+
+    <!-- Restore / Install -->
+    <string name="restore_progress_title">Installing %1$d of %2$d — %3$s</string>
+    <string name="restore_unknown_sources_title">Allow app installs</string>
+    <string name="restore_unknown_sources_body">Allow SaveAPK to install apps from unknown sources in Android Settings, then return to continue.</string>
+    <string name="restore_unknown_sources_cta">Open settings</string>
+    <string name="restore_result_title">Restore complete</string>
+    <string name="restore_status_installed">Installed</string>
+    <string name="restore_status_cancelled">Cancelled</string>
+    <string name="restore_status_failed">Failed</string>
+
+    <!-- Delete Confirmation -->
+    <string name="delete_confirm_title">Delete %1$d backups?</string>
+    <string name="delete_confirm_single_title">Delete backup?</string>
+    <string name="delete_confirm_body">This can\'t be undone.</string>
+    <string name="snackbar_deleted">Deleted %1$d backup(s)</string>
+    <string name="snackbar_folder_updated">Backup folder updated</string>
+    <string name="snackbar_folder_lost">Backup folder unavailable. Please choose a folder again.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_backup_folder">Backup folder</string>
+    <string name="settings_backup_folder_not_set">Not chosen yet</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_keep_old_versions">Keep old version APKs</string>
+    <string name="settings_keep_old_versions_desc_on">File names include the version so older backups stay.</string>
+    <string name="settings_keep_old_versions_desc_off">Newer backups overwrite the previous file for that app.</string>
+    <string name="settings_show_system_apps">Show system apps</string>
+    <string name="settings_show_system_apps_desc">Include pre-installed system apps in the Installed list.</string>
+    <string name="settings_privacy_policy">Privacy policy</string>
+    <string name="settings_privacy_policy_desc">Offline only · No data collected</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy policy</string>
+    <string name="privacy_headline">Your apps stay on your device</string>
+    <string name="privacy_body">No data collected. No internet access. Everything stays on your device.</string>
+    <string name="privacy_details">SaveAPK has no internet permission, no analytics, no ads, and no background services. Installed app lists are read locally from Android\'s PackageManager, and APK backups are written strictly to the folder you select via the system file picker.</string>
+</resources>
